@@ -1,4 +1,3 @@
-# Application Walkthrough
 A user guide to playing **Jelly Deep: A Way Out**. The game is designed to work with a left and right controller.
 
 ##  ⫶☰  &nbsp; Table of contents
